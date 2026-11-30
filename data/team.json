@@ -1,0 +1,91 @@
+{
+  "_comment": "Edit this file to update the Team page. 'status' is 'active' or 'recruiting'. 'photo' is optional (path under assets/img/team/). 'wp' lists work packages the person leads or contributes to.",
+  "core": [
+    {
+      "name": "Dr Bastien Y. Queste",
+      "role": "Principal Investigator",
+      "affiliation": "Department of Marine Sciences, University of Gothenburg",
+      "wp": ["WP1", "WP2", "WP3"],
+      "bio": "Physical oceanographer leading the FLOW-Lab. Works on fine-scale ocean dynamics, oxygen minimum zones and autonomous ocean observations, and pioneered the integration of ultra-trace (nanomolar) oxygen sensing on underwater gliders.",
+      "photo": "",
+      "status": "active",
+      "links": {
+        "web": "https://www.flow-lab.org",
+        "orcid": "https://orcid.org/0000-0002-3786-2275",
+        "email": "bastien.queste@gu.se"
+      }
+    },
+    {
+      "name": "PhD student",
+      "role": "Doctoral researcher – ventilation & nanomolar O₂",
+      "affiliation": "University of Gothenburg",
+      "wp": ["WP1", "WP2"],
+      "bio": "Will lead the glider and ship-based measurements of nanomolar oxygen supply (T1.1, T1.2, T2.1), learning to build and maintain InTail sensors, and contribute to satellite diagnostics in WP3.",
+      "photo": "",
+      "status": "recruiting",
+      "applyUrl": "",
+      "links": {}
+    },
+    {
+      "name": "Postdoctoral researcher 1",
+      "role": "Postdoc – organic matter fluxes & particle imaging",
+      "affiliation": "University of Gothenburg",
+      "wp": ["WP2", "WP3"],
+      "bio": "Will quantify organic matter degradation from particle flux attenuation (UVP6, optical and acoustic backscatter) and link it to ventilation (T2.2, T2.3), with a research exchange at Sorbonne University.",
+      "photo": "",
+      "status": "recruiting",
+      "applyUrl": "",
+      "links": {}
+    },
+    {
+      "name": "Postdoctoral researcher 2",
+      "role": "Postdoc – satellite observations & mechanistic modelling",
+      "affiliation": "University of Gothenburg",
+      "wp": ["WP3"],
+      "bio": "Will develop the satellite-to-subsurface framework (SWOT, Sentinel-3, PACE) and the flux-based model of respiration regimes (T3.1–T3.3), with a research exchange at Carnegie Science.",
+      "photo": "",
+      "status": "recruiting",
+      "applyUrl": "",
+      "links": {}
+    }
+  ],
+  "collaborators": [
+    {
+      "name": "Dr Laura Bristow",
+      "affiliation": "University of Gothenburg, Sweden",
+      "role": "InTail sensor development; RECLESS PI; chief scientist on partner cruises; stable-isotope incubations (WP1, WP2)"
+    },
+    {
+      "name": "Dr Morten Larsen",
+      "affiliation": "University of Southern Denmark (SDU)",
+      "role": "InTail / trace-oxygen sensor development and calibration (WP1)"
+    },
+    {
+      "name": "Dr Lars Stemmann",
+      "affiliation": "Sorbonne University, France",
+      "role": "Particle imaging (UVP) and carbon flux estimation; hosts Postdoc 1 (WP2)"
+    },
+    {
+      "name": "Dr Emily Zakem",
+      "affiliation": "Carnegie Science, USA",
+      "role": "Flux-based modelling of aerobic/anaerobic metabolisms; hosts Postdoc 2 and the PI (WP3)"
+    }
+  ],
+  "partner_projects": [
+    {
+      "name": "WHIRLS",
+      "lead": "PI: Sebastiaan Swart",
+      "description": "ERC project at the University of Gothenburg on submesoscale ocean dynamics."
+    },
+    {
+      "name": "RECLESS",
+      "lead": "PI: Laura Bristow",
+      "description": "ERC project on recycling versus loss in the marine nitrogen cycle and expanding low-O₂ regions; partner cruises and incubations."
+    },
+    {
+      "name": "SOFIA",
+      "lead": "PI: Marcel du Plessis",
+      "description": "ERC project using satellite observations to diagnose fine-scale vertical exchanges in the ocean."
+    }
+  ]
+}

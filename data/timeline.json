@@ -1,0 +1,127 @@
+{
+  "_comment": "Edit this file to update the Timeline page. Quarters are written 'YYYY-Qn'. Dates are ISO 'YYYY-MM-DD' (or 'YYYY-MM' if the day is unknown). Field campaign 'status': scheduled | anticipated | ongoing | completed. Conference 'status' is computed automatically from dates unless 'cancelled' is set to true.",
+  "project": {
+    "start": "2027-Q1",
+    "end": "2031-Q4",
+    "note": "Provisional schedule from the ERC proposal (Table 1). The exact start date follows the grant agreement."
+  },
+  "people": {
+    "PhD": { "label": "PhD student", "colour": "#4fb8e8" },
+    "PD1": { "label": "Postdoc 1", "colour": "#3ec95c" },
+    "PD2": { "label": "Postdoc 2", "colour": "#eea47f" }
+  },
+  "workpackages": [
+    {
+      "id": "WP1",
+      "title": "Reveal how OMZ are ventilated, down to nanomolar O₂",
+      "tasks": [
+        { "id": "T1.1", "title": "Broad-scale mapping of nanomolar O₂", "markers": true },
+        { "id": "T1.2", "title": "Glider process studies of fine-scale ventilation", "markers": true }
+      ]
+    },
+    {
+      "id": "WP2",
+      "title": "How O₂ and organic matter supply control respiration pathways",
+      "tasks": [
+        { "id": "T2.1", "title": "Oxidant flux budgets (O₂, NO₃⁻, NO₂⁻)", "start": "2027-Q3", "end": "2030-Q4", "who": ["PhD"] },
+        { "id": "T2.2", "title": "Organic matter degradation from particle fluxes", "start": "2027-Q4", "end": "2029-Q4", "who": ["PD1"] },
+        { "id": "T2.3", "title": "Validation with stable-isotope incubations", "start": "2028-Q2", "end": "2029-Q4", "who": ["PD1"] }
+      ]
+    },
+    {
+      "id": "WP3",
+      "title": "Predict OMZ respiration from surface ocean signals",
+      "tasks": [
+        { "id": "T3.1", "title": "Fine-scale dynamics from high-resolution altimetry", "start": "2029-Q1", "end": "2031-Q2", "who": ["PD2", "PhD"] },
+        { "id": "T3.2", "title": "Physically mediated export from satellites", "start": "2029-Q1", "end": "2031-Q2", "who": ["PD2", "PD1"] },
+        { "id": "T3.3", "title": "Mechanistic framework for respiration regimes", "start": "2029-Q1", "end": "2031-Q4", "who": ["PD2"] }
+      ]
+    }
+  ],
+  "staff": [
+    { "id": "PhD", "start": "2027-Q3", "end": "2031-Q2" },
+    { "id": "PD1", "start": "2027-Q4", "end": "2030-Q3" },
+    { "id": "PD2", "start": "2029-Q1", "end": "2031-Q4" }
+  ],
+  "field_markers": [
+    { "quarter": "2027-Q3", "type": "scheduled" },
+    { "quarter": "2028-Q1", "type": "scheduled" },
+    { "quarter": "2028-Q3", "type": "anticipated" },
+    { "quarter": "2028-Q4", "type": "extended" },
+    { "quarter": "2029-Q1", "type": "anticipated" },
+    { "quarter": "2029-Q3", "type": "anticipated" }
+  ],
+  "fieldwork": [
+    {
+      "title": "Eastern Tropical Pacific OMZ cruise",
+      "region": "Tropical Pacific",
+      "when": "Summer 2027",
+      "start": "2027-06",
+      "end": "2027-09",
+      "status": "scheduled",
+      "platforms": "Ship survey with towed undulating CTD + InTail, glider swarm",
+      "description": "Partner cruise by invitation of L. Bristow (chief scientist, RECLESS). Broad-scale nanomolar O₂ mapping (T1.1), glider process studies (T1.2) and incubation comparison (T2.3)."
+    },
+    {
+      "title": "Baltic Sea campaign – R/V Skagerak",
+      "region": "Baltic Sea",
+      "when": "2027 (flexible 2027–2029)",
+      "start": "2027-06",
+      "end": "2029-12",
+      "status": "scheduled",
+      "platforms": "R/V Skagerak (20 days), gliders with InTail",
+      "description": "20-day cruise on the University of Gothenburg's research vessel, building on InTail glider pilot studies in the Baltic."
+    },
+    {
+      "title": "South Atlantic / Benguela upwelling",
+      "region": "South-East Atlantic",
+      "when": "2027–2028",
+      "start": "2027-10",
+      "end": "2028-06",
+      "status": "anticipated",
+      "platforms": "Ship survey and gliders",
+      "description": "Likely cruise via a pending Schmidt Ocean Institute proposal and the West African Margin Ocean Biogeochemistry Virtual Institute (OBVI)."
+    },
+    {
+      "title": "Extended glider campaign off Oman",
+      "region": "Arabian Sea",
+      "when": "2028–2029 (9–12 months)",
+      "start": "2028-10",
+      "end": "2029-09",
+      "status": "anticipated",
+      "platforms": "Glider swarm (InTail, ADCP, microstructure, UVP6) with small-boat turnarounds every ~6 weeks",
+      "description": "Year-long occupation to capture seasonal variability in OMZ ventilation and respiration."
+    },
+    {
+      "title": "South Pacific OMZ (Chile)",
+      "region": "Eastern Tropical South Pacific",
+      "when": "2028–2029",
+      "start": "2028-07",
+      "end": "2029-06",
+      "status": "anticipated",
+      "platforms": "Ship survey and gliders",
+      "description": "Cruise opportunity under discussion with Chilean partners."
+    },
+    {
+      "title": "Arabian Sea cruise",
+      "region": "Arabian Sea",
+      "when": "2029",
+      "start": "2029-01",
+      "end": "2029-12",
+      "status": "anticipated",
+      "platforms": "Ship survey and gliders",
+      "description": "Cruise opportunity under discussion with Omani and Indian partners."
+    }
+  ],
+  "conferences": [
+    { "name": "EGU General Assembly 2027", "location": "Vienna, Austria & online", "start": "2027-04-04", "end": "2027-04-09", "url": "https://meetingorganizer.copernicus.org/EGU27/" },
+    { "name": "AGU Annual Meeting 2027", "location": "Washington, DC, USA", "start": "2027-12-13", "end": "2027-12-17", "url": "https://www.agu.org/" },
+    { "name": "Ocean Sciences Meeting 2028", "location": "Vancouver, BC, Canada", "start": "2028-02-27", "end": "2028-03-03", "url": "https://www.agu.org/ocean-sciences-meeting" },
+    { "name": "EGU General Assembly 2028", "location": "Vienna, Austria & online", "start": "2028-04", "end": "", "url": "https://www.egu.eu/meetings/general-assembly/", "tbc": true },
+    { "name": "AGU Annual Meeting 2028", "location": "San Diego, CA, USA", "start": "2028-12", "end": "", "url": "https://www.agu.org/", "tbc": true },
+    { "name": "EGU General Assembly 2029", "location": "Vienna, Austria & online", "start": "2029-04", "end": "", "url": "https://www.egu.eu/meetings/general-assembly/", "tbc": true },
+    { "name": "Ocean Sciences Meeting 2030", "location": "TBC", "start": "2030-02", "end": "", "url": "https://www.agu.org/ocean-sciences-meeting", "tbc": true },
+    { "name": "EGU General Assembly 2030", "location": "Vienna, Austria & online", "start": "2030-04", "end": "", "url": "https://www.egu.eu/meetings/general-assembly/", "tbc": true },
+    { "name": "EGU General Assembly 2031", "location": "Vienna, Austria & online", "start": "2031-04", "end": "", "url": "https://www.egu.eu/meetings/general-assembly/", "tbc": true }
+  ]
+}
