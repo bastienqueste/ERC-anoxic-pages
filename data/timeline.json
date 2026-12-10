@@ -1,9 +1,9 @@
 {
   "_comment": "Edit this file to update the Timeline page. Quarters are written 'YYYY-Qn'. Dates are ISO 'YYYY-MM-DD' (or 'YYYY-MM' if the day is unknown). Field campaign 'status': scheduled | anticipated | ongoing | completed. Conference 'status' is computed automatically from dates unless 'cancelled' is set to true.",
   "project": {
-    "start": "2027-Q1",
-    "end": "2031-Q4",
-    "note": "Provisional schedule from the ERC proposal (Table 1). The exact start date follows the grant agreement."
+    "start": "2027-Q2",
+    "end": "2032-Q2",
+    "note": "The project runs from 1 May 2027 to 30 April 2032. Task schedule is provisional, from the ERC proposal (Table 1)."
   },
   "people": {
     "PhD": { "label": "PhD student", "colour": "#4fb8e8" },
